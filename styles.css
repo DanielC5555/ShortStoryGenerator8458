@@ -1,0 +1,205 @@
+/* === RESET & BASE === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #1a202c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+    min-height: 100vh;
+}
+
+/* === MAIN CONTAINER === */
+body > * {
+    max-width: 800px;
+    width: 100%;
+}
+
+/* === HEADINGS === */
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2b6cb0;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+
+h1 + p {
+    text-align: center;
+    color: #4a5568;
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    background: #edf2f7;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+}
+
+h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-top: 1.8rem;
+    margin-bottom: 0.3rem;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 0.3rem;
+}
+
+h2 + p {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+}
+
+/* === LABELS & INPUTS === */
+label {
+    display: block;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 0.25rem;
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    background: white;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    margin-bottom: 0.5rem;
+}
+
+input[type="text"]:focus,
+select:focus {
+    outline: none;
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+}
+
+input[type="text"] {
+    font-family: inherit;
+}
+
+/* === SELECT DROPDOWN === */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%234a5568' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+    cursor: pointer;
+}
+
+/* === BUTTON === */
+#createstoryBtn {
+    display: inline-block;
+    width: 100%;
+    padding: 0.9rem 2rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: white;
+    background: #2b6cb0;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.25s, transform 0.1s;
+    margin-top: 0.5rem;
+}
+
+#createstoryBtn:hover {
+    background: #1a4f8b;
+}
+
+#createstoryBtn:active {
+    transform: scale(0.97);
+}
+
+#createstoryBtn:disabled {
+    background: #a0aec0;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* === STORY DISPLAY === */
+#storyText {
+    background: white;
+    padding: 2rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+    min-height: 150px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #1a202c;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin-top: 0.5rem;
+    transition: box-shadow 0.2s;
+}
+
+#storyText:empty::before {
+    content: "Story will generate here.";
+    color: #a0aec0;
+    font-style: italic;
+}
+
+#storyText.loading {
+    color: #4a5568;
+    opacity: 0.7;
+}
+
+/* === RESPONSIVE TWEAKS === */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    #storyText {
+        padding: 1.2rem 1.2rem;
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    input[type="text"],
+    select {
+        font-size: 0.95rem;
+        padding: 0.6rem 0.9rem;
+    }
+
+    #createstoryBtn {
+        font-size: 1rem;
+        padding: 0.8rem;
+    }
+}
+
+/* === UTILITY: SPACING === */
+br {
+    display: none;
+}
+
+/* === FURIGANA / RUBY SUPPORT === */
+ruby {
+    ruby-align: center;
+}
+
+rt {
+    font-size: 0.65rem;
+    color: #4a5568;
+    font-weight: 400;
+}

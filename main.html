@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Short Story Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <h1>Short Story Generator</h1>	
+  <p>Click Generate the generate a new story. Make sure to Write the langauge and select a grade. Type what kind of story you want in the about section if desired.</p>
+
+  <h2>API Key</h2>
+  <p>Enter your deepseek api key.</p>
+  <label for="apiKey">API Key:</label>
+  <input name ="apiKey" type="text" id="apiKeyInput">
+
+  <h2>Difficulty</h2>
+  <p>Please choose your difficulty level. 1-2 is beginner, 3-5 is intermediate, 6-8 is advanced and 9-10 is expert.</p>
+  <label for="difficulty">Subject:</label>
+  <select name="difficulty" id="difficultySelect">
+    <option value="1">Level 1</option>
+    <option value="2">Level 2</option>
+    <option value="3">Level 3</option>
+    <option value="4">Level 4</option>
+    <option value="5">Level 5</option>
+    <option value="6">Level 6</option>
+    <option value="7">Level 7</option>
+    <option value="8">Level 8</option>
+    <option value="9">Level 9</option>
+    <option value="10">Level 10</option>
+  </select>
+  
+  <h2>Language</h2>
+  <p>Please enter a chosen langauge for the story to be in.</p>
+  <label for="language">Language:</label>
+  <input name ="language" type="text" id="languageInput">
+  
+  <h2>About</h2>
+  <p>Leave empty or write what you want the story to be about.</p>
+  <label for="about">Subject:</label>
+  <input name ="about" type="text" id="aboutInput">
+  
+  <h2>Generate</h2>
+  <button type="button" id="createstoryBtn">Create Story</button>
+
+  <h2>Story</h2>
+  <p id="storyText">Story will generate here.</p>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
